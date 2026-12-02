@@ -1,0 +1,6 @@
+{
+  "name": "Haft Khan",
+  "description": "Retro pixel-art endless surface runner set across ancient Iranian landmarks with Persian mythology bosses and traditional instrumental soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
